@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Work for a cause, not for applause.* ❞
+### ❝ *Simplicity is prerequisite for reliability.* ❞
 
-#### *— Rumi*
+#### *— Edsger W. Dijkstra*
 
 </div>
 <!-- QUOTE_END -->
