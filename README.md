@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Simplicity is prerequisite for reliability.* ❞
+### ❝ *Talk is cheap. Show me the code.* ❞
 
-#### *— Edsger W. Dijkstra*
+#### *— Linus Torvalds*
 
 </div>
 <!-- QUOTE_END -->
