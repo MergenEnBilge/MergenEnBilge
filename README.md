@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Talk is cheap. Show me the code.* ❞
+### ❝ *Great works are performed not by strength, but by perseverance.* ❞
 
-#### *— Linus Torvalds*
+#### *— Samuel Johnson*
 
 </div>
 <!-- QUOTE_END -->
