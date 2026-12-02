@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Great works are performed not by strength, but by perseverance.* ❞
+### ❝ *Innovation distinguishes between a leader and a follower.* ❞
 
-#### *— Samuel Johnson*
+#### *— Steve Jobs*
 
 </div>
 <!-- QUOTE_END -->
