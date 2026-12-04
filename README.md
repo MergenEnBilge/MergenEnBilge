@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *The function of good software is to make the complex appear simple.* ❞
+### ❝ *The only true wisdom is in knowing you know nothing.* ❞
 
-#### *— Grady Booch*
+#### *— Socrates*
 
 </div>
 <!-- QUOTE_END -->
