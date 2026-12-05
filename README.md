@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *The only true wisdom is in knowing you know nothing.* ❞
+### ❝ *Perfection is achieved not when there is nothing more to add, but when there is nothing more to take away.* ❞
 
-#### *— Socrates*
+#### *— Antoine de Saint-Exupery*
 
 </div>
 <!-- QUOTE_END -->
