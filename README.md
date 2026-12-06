@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Perfection is achieved not when there is nothing more to add, but when there is nothing more to take away.* ❞
+### ❝ *Great works are performed not by strength, but by perseverance.* ❞
 
-#### *— Antoine de Saint-Exupery*
+#### *— Samuel Johnson*
 
 </div>
 <!-- QUOTE_END -->
