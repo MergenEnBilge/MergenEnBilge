@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *The wind and the waves are always on the side of the ablest navigator.* ❞
+### ❝ *Innovation distinguishes between a leader and a follower.* ❞
 
-#### *— Edward Gibbon*
+#### *— Steve Jobs*
 
 </div>
 <!-- QUOTE_END -->
