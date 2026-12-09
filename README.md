@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Innovation distinguishes between a leader and a follower.* ❞
+### ❝ *Do not let what you cannot do interfere with what you can do.* ❞
 
-#### *— Steve Jobs*
+#### *— John Wooden*
 
 </div>
 <!-- QUOTE_END -->
