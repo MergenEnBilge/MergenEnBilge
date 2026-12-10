@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Do not let what you cannot do interfere with what you can do.* ❞
+### ❝ *A man who has committed a mistake and doesn't correct it is committing another mistake.* ❞
 
-#### *— John Wooden*
+#### *— Confucius*
 
 </div>
 <!-- QUOTE_END -->
