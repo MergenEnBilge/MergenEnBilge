@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *A man who has committed a mistake and doesn't correct it is committing another mistake.* ❞
+### ❝ *An investment in knowledge pays the best interest.* ❞
 
-#### *— Confucius*
+#### *— Benjamin Franklin*
 
 </div>
 <!-- QUOTE_END -->
