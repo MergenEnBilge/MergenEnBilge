@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *An investment in knowledge pays the best interest.* ❞
+### ❝ *Success is no accident. It is hard work, perseverance, learning, and love of what you are doing.* ❞
 
-#### *— Benjamin Franklin*
+#### *— Pelé*
 
 </div>
 <!-- QUOTE_END -->
