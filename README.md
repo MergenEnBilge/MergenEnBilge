@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Success is no accident. It is hard work, perseverance, learning, and love of what you are doing.* ❞
+### ❝ *Any fool can write code that a computer can understand. Good programmers write code that humans can understand.* ❞
 
-#### *— Pelé*
+#### *— Martin Fowler*
 
 </div>
 <!-- QUOTE_END -->
