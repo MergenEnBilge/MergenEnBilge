@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Any fool can write code that a computer can understand. Good programmers write code that humans can understand.* ❞
+### ❝ *Opportunities multiply as they are seized.* ❞
 
-#### *— Martin Fowler*
+#### *— Sun Tzu*
 
 </div>
 <!-- QUOTE_END -->
