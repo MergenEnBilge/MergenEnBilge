@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Opportunities multiply as they are seized.* ❞
+### ❝ *Do not let what you cannot do interfere with what you can do.* ❞
 
-#### *— Sun Tzu*
+#### *— John Wooden*
 
 </div>
 <!-- QUOTE_END -->
