@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Do not let what you cannot do interfere with what you can do.* ❞
+### ❝ *An investment in knowledge pays the best interest.* ❞
 
-#### *— John Wooden*
+#### *— Benjamin Franklin*
 
 </div>
 <!-- QUOTE_END -->
