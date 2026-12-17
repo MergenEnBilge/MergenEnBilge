@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *An investment in knowledge pays the best interest.* ❞
+### ❝ *Opportunities multiply as they are seized.* ❞
 
-#### *— Benjamin Franklin*
+#### *— Sun Tzu*
 
 </div>
 <!-- QUOTE_END -->
