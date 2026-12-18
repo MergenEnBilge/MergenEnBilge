@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Opportunities multiply as they are seized.* ❞
+### ❝ *Code is like humor. When you have to explain it, it's bad.* ❞
 
-#### *— Sun Tzu*
+#### *— Cory House*
 
 </div>
 <!-- QUOTE_END -->
