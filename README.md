@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Code is like humor. When you have to explain it, it's bad.* ❞
+### ❝ *Simplicity is the soul of efficiency.* ❞
 
-#### *— Cory House*
+#### *— Austin Freeman*
 
 </div>
 <!-- QUOTE_END -->
