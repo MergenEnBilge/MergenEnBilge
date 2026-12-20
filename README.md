@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Simplicity is the soul of efficiency.* ❞
+### ❝ *The wise adapt themselves to circumstances, as water shapes itself to the vessel.* ❞
 
-#### *— Austin Freeman*
+#### *— Confucius*
 
 </div>
 <!-- QUOTE_END -->
