@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *The wise adapt themselves to circumstances, as water shapes itself to the vessel.* ❞
+### ❝ *The best way to predict the future is to invent it.* ❞
 
-#### *— Confucius*
+#### *— Alan Kay*
 
 </div>
 <!-- QUOTE_END -->
