@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *The best way to predict the future is to invent it.* ❞
+### ❝ *Programs are meant to be read by humans and only incidentally for computers to execute.* ❞
 
-#### *— Alan Kay*
+#### *— Harold Abelson*
 
 </div>
 <!-- QUOTE_END -->
