@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *The wind and the waves are always on the side of the ablest navigator.* ❞
+### ❝ *Experience is the name everyone gives to their mistakes.* ❞
 
-#### *— Edward Gibbon*
+#### *— Oscar Wilde*
 
 </div>
 <!-- QUOTE_END -->
