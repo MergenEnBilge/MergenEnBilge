@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Vision without execution is hallucination.* ❞
+### ❝ *Do not pray for an easy life, pray for the strength to endure a difficult one.* ❞
 
-#### *— Thomas Edison*
+#### *— Bruce Lee*
 
 </div>
 <!-- QUOTE_END -->
