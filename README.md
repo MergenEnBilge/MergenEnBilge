@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Programs are meant to be read by humans and only incidentally for computers to execute.* ❞
+### ❝ *Do not pray for an easy life, pray for the strength to endure a difficult one.* ❞
 
-#### *— Harold Abelson*
+#### *— Bruce Lee*
 
 </div>
 <!-- QUOTE_END -->
