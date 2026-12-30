@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Programs are meant to be read by humans and only incidentally for computers to execute.* ❞
+### ❝ *Any fool can write code that a computer can understand. Good programmers write code that humans can understand.* ❞
 
-#### *— Harold Abelson*
+#### *— Martin Fowler*
 
 </div>
 <!-- QUOTE_END -->
