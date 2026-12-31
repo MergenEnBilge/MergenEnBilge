@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Any fool can write code that a computer can understand. Good programmers write code that humans can understand.* ❞
+### ❝ *Be yourself; everyone else is already taken.* ❞
 
-#### *— Martin Fowler*
+#### *— Oscar Wilde*
 
 </div>
 <!-- QUOTE_END -->
