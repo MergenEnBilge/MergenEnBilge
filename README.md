@@ -4,9 +4,9 @@
 <!-- QUOTE_START -->
 <div align="center">
 
-### ❝ *Discipline is the bridge between goals and accomplishment.* ❞
+### ❝ *Opportunities multiply as they are seized.* ❞
 
-#### *— Jim Rohn*
+#### *— Sun Tzu*
 
 </div>
 <!-- QUOTE_END -->
